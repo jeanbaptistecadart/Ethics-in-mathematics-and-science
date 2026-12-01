@@ -5,11 +5,11 @@ At each seminar, at least one scientist, philosopher, historian, economist, etc 
 
 If you are interested to be in the mailing list to get information about the coming events, please answer to <a href="https://docs.google.com/forms/d/e/1FAIpQLSfelV7Q0BK7YsSzrlW2TH9DGLsgJ7Ik7XWBiuYtAmENJeGmJw/viewform?usp=dialog">this form<a/> or email jean-baptiste.cadart@proton.me
 
-**First Talk :** <a href="https://www.uni-saarland.de/lehrstuhl/lazic/prof-dr-vladimir-lazic/vladimir-lazic-where-i-stand-on-ai.html">Vladimir Lazić</a> - Discussion and debate from "Where I stand on AI". Thursday 29th of October, 9-10:30 a.m. UTC+2 (Paris Time). Replay on <a href="https://www.youtube.com/watch?v=GlTFK2jDNpI">Youtube<a/>. 
+**First Talk :** <a href="https://www.uni-saarland.de/lehrstuhl/lazic/prof-dr-vladimir-lazic/vladimir-lazic-where-i-stand-on-ai.html">Vladimir Lazić</a> - Discussion and debate from "Where I stand on AI". Thursday 29th of October 2026, 9-10:30 a.m. UTC+2 (Paris Time). Replay on <a href="https://www.youtube.com/watch?v=GlTFK2jDNpI">Youtube<a/>. 
 
 In his essay <a href="https://www.uni-saarland.de/fileadmin/upload/lehrstuhl/lazic/WhereIStand/Principles.pdf">Where I stand on AI<a/> released over the summer, Vladimir Lazić explains his choice not to use AI in his work, and analyze the behavior of mathematicians and AI companies through the lens of psychology and economy. Using this essay as a starting point, this talk aims to get a deeper understanding of the relation between the mathematical community and the AI companies, the moral values in science in general and the ways to resist both at an individual and a systemic level.
 
-**Second Talk :** Discussion and debate with <a href="https://www.mauricechiodo.com/">Maurice Chiodo<a/> on Ethic in mathematics, as a field of study, a formation and a practice. Wednesday 9th of December, 16:30-18 p.m. UTC+2 (Paris Time). 
+**Second Talk :** Discussion and debate with <a href="https://www.mauricechiodo.com/">Maurice Chiodo<a/> on Ethic in mathematics, as a field of study, a formation and a practice. Wednesday 9th of December 2026, 16:30-18 p.m. UTC+2 (Paris Time). 
 
 Link to the meeting : visio.numerique.gouv.fr/ybx-eudh-jti with code 434 061 8558#.
 
