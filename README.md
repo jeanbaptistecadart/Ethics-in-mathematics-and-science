@@ -9,7 +9,7 @@ If you are interested to be in the mailing list to get information about the com
 
 In his essay <a href="https://www.uni-saarland.de/fileadmin/upload/lehrstuhl/lazic/WhereIStand/Principles.pdf">Where I stand on AI<a/> released over the summer, Vladimir Lazić explains his choice not to use AI in his work, and analyze the behavior of mathematicians and AI companies through the lens of psychology and economy. Using this essay as a starting point, this talk aims to get a deeper understanding of the relation between the mathematical community and the AI companies, the moral values in science in general and the ways to resist both at an individual and a systemic level.
 
-**Second Talk :** Discussion and debate with <a href="https://www.mauricechiodo.com/">Maurice Chiodo<a/> on Ethic in mathematics, as a field of study, a formation and a practice. Wednesday 9th of December 2026, 16:30-18 p.m. UTC+2 (Paris Time). 
+**Second Talk :** Discussion and debate with <a href="https://www.mauricechiodo.com/">Maurice Chiodo<a/> on Ethics in mathematics, as a field of study, a formation and a practice. Wednesday 9th of December 2026, 16:30-18 p.m. UTC+2 (Paris Time). 
 
 Link to the meeting : visio.numerique.gouv.fr/ybx-eudh-jti with code 434 061 8558#.
 
